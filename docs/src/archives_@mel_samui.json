@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "title": "【大切なお知らせ】ななはぴを卒業します #花鹿める / ななはぴ",
+      "image": "https://i.ytimg.com/vi_webp/wcZ8QrBEoK0/maxresdefault.webp",
+      "alt": "【大切なお知らせ】ななはぴを卒業します #花鹿める / ななはぴ",
+      "description": "説明なし",
+      "videoId": "wcZ8QrBEoK0",
+      "video_url": "https://www.youtube.com/watch?v=wcZ8QrBEoK0",
+      "tags": [
+        "#花鹿める"
+      ],
+      "upload_date": "2026-11-30T19:00:00"
+    },
+    {
       "title": "歌枠⌇冬、ですな⛄  ̖́-#花鹿める / ななはぴ",
       "image": "https://i.ytimg.com/vi_webp/kiQVbpHAYV8/maxresdefault.webp",
       "alt": "歌枠⌇冬、ですな⛄  ̖́-#花鹿める / ななはぴ",
@@ -6706,6 +6718,6 @@
     "#初配信",
     "#cover"
   ],
-  "last_updated": "2026-11-30T15:38:17.159672",
-  "total_videos": 524
+  "last_updated": "2026-11-30T18:38:09.724213",
+  "total_videos": 525
 }
