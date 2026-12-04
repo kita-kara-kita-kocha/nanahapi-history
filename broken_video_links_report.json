@@ -1,7 +1,91 @@
 {
   "total_checked": 70,
-  "broken_count": 2,
+  "broken_count": 54,
   "broken_links": [
+    {
+      "file": "archives_@mel_samui.json",
+      "title": "雪降るしずかな夜に眠れる歌を⛄  ̖́-  #花鹿める / ななはぴ",
+      "video_url": "https://www.youtube.com/watch?v=ITc5DSG3bSQ",
+      "upload_date": "2026-12-04T00:48:46",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@mel_samui.json",
+      "title": "雪降る夜に路上ライブ⛄  ̖́-  #花鹿める / ななはぴ",
+      "video_url": "https://www.youtube.com/watch?v=3UKMyAIEupo",
+      "upload_date": "2026-12-02T19:31:19",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@mel_samui.json",
+      "title": "歌枠⌇アコギ弾き語りでのんびりうたいます⛄  ̖́-#花鹿める / ななはぴ",
+      "video_url": "https://www.youtube.com/watch?v=mIt8JfQqjl8",
+      "upload_date": "2026-12-01T20:00:51",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@mel_samui.json",
+      "title": "【大切なお知らせ】ななはぴを卒業します #花鹿める / ななはぴ",
+      "video_url": "https://www.youtube.com/watch?v=wcZ8QrBEoK0",
+      "upload_date": "2026-11-30T19:01:40",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@mel_samui.json",
+      "title": "歌枠⌇冬、ですな⛄  ̖́-#花鹿める / ななはぴ",
+      "video_url": "https://www.youtube.com/watch?v=kiQVbpHAYV8",
+      "upload_date": "2026-11-27T18:46:06",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@koyuchan_.json",
+      "title": "【 #雑談  】バーチャル東京旅行の　感想雑談~~~~~！！【 #星降こゆ  #freetalk  #初見歓迎 】",
+      "video_url": "https://www.youtube.com/watch?v=opGLb14If5Y",
+      "upload_date": "2026-12-01T20:59:39",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@koyuchan_.json",
+      "title": "【 #歌枠  】決勝進出確定！イベント応援の感謝をこめて、リクOK歌枠！【 #星降こゆ  #vtuber  #KARAOKE 】",
+      "video_url": "https://www.youtube.com/watch?v=-El4mxnIhF0",
+      "upload_date": "2026-11-30T21:01:05",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@koyuchan_.json",
+      "title": "【 #歌枠  】イベント最終日！23:59まで駆け抜ける歌枠~~~！⭐【 #星降こゆ  #vtuber  #KARAOKE 】",
+      "video_url": "https://www.youtube.com/watch?v=gQu-qva3haM",
+      "upload_date": "2026-11-26T20:59:33",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@7_hapi_.json",
+      "title": "【#ななはぴ5周年】シュガーソングとビターステップ/UNISON SQUARE GARDEN【合唱 / 歌ってみた】",
+      "video_url": "https://www.youtube.com/watch?v=80S4I2TCdCc",
+      "upload_date": "2026-07-18T20:00:06",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@7_hapi_.json",
+      "title": "【切り抜き動画】ななはぴメンバーでめっちゃカメレオンコラボ！【#ななはぴ】",
+      "video_url": "https://www.youtube.com/watch?v=yY1ueZTPDuE",
+      "upload_date": "2026-07-17T18:00:20",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@7_hapi_.json",
+      "title": "【4周年サマフェス】UNDEAD【花鹿める】#shots #切り抜き",
+      "video_url": "https://www.youtube.com/watch?v=S-YRh4XPJZE",
+      "upload_date": "2025-11-11T19:00:45",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@7_hapi_.json",
+      "title": "【4周年サマフェス】Division Battle Anthem【切札アタル】#shots #切り抜き",
+      "video_url": "https://www.youtube.com/watch?v=dmZtBKwawWs",
+      "upload_date": "2025-11-10T19:00:56",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
     {
       "file": "archives_@rinka__angel.json",
       "title": "ハロウィンパーティ🎃(予定) #リンエア",
@@ -15,6 +99,286 @@
       "video_url": "https://www.youtube.com/watch?v=hu1_j6tA2rQ",
       "upload_date": "2026-10-17T20:00:00",
       "error": "動画エラー（削除済みの可能性）: status=ERROR"
+    },
+    {
+      "file": "archives_@rinka__angel.json",
+      "title": "【限界】最強のおつまみは「味の素」と熱弁する泥酔女の末路 #shorts #リンエア",
+      "video_url": "https://www.youtube.com/watch?v=qobGxGSnslc",
+      "upload_date": "2026-10-14T20:00:19",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@rinka__angel.json",
+      "title": "【悲報】泥酔女、記憶がないまま毎月お金を搾取されていました… #shorts #リンエア",
+      "video_url": "https://www.youtube.com/watch?v=xW8uRrSrCSU",
+      "upload_date": "2026-10-13T20:00:05",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@nicola_aldin.json",
+      "title": "一番の宝物 ～Yui final ver.～ - Girls Dead Monster STARRING LiSA 【covered by ニコラ・アルディン】",
+      "video_url": "https://www.youtube.com/watch?v=KBgb1BChISo",
+      "upload_date": "2023-06-30T20:00:07",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@nicola_aldin.json",
+      "title": "桜のあと (all quartets lead to the?) / ニコラ・アルディン【遠坂ユラ主催LIVE『MEMENTO U 2nd』2023/5/7 開催】#MEMENTO_U2nd",
+      "video_url": "https://www.youtube.com/watch?v=K2BVyjZuSeM",
+      "upload_date": "2023-05-22T20:00:23",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@nicola_aldin.json",
+      "title": "【歌ってみた】エライエライエライ！／キノシタ(kinoshita) 【covered by ニコラ・アルディン】",
+      "video_url": "https://www.youtube.com/watch?v=HXXRVFMpQb4",
+      "upload_date": "2023-05-21T20:00:20",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@nicola_aldin.json",
+      "title": "【歌ってみた】ヒャダインのじょーじょーゆーじょー 【covered by ニコラ・アルディン＆ココロニ・ノンノ #ニコロニ】",
+      "video_url": "https://www.youtube.com/watch?v=Krw8Th9EKrs",
+      "upload_date": "2023-05-03T20:00:08",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@nicola_aldin.json",
+      "title": "エイプリルと恋日記 / msyマスイ Covered by ニコラ・アルディン【歌ってみた / Vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=x1zQSoxkYfI",
+      "upload_date": "2023-04-02T19:00:44",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@nekono_chiyuru.json",
+      "title": "【 #浮気判定シート #雑談  】変わり者がどこからが浮気なのかジャッジする【 #猫野ちゆる  /  #Vtuber 】",
+      "video_url": "https://www.youtube.com/watch?v=XqQ5VWs7V0I",
+      "upload_date": "2026-12-03T20:00:14",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@nekono_chiyuru.json",
+      "title": "【 #splatoon3 】新シーズン❗黒ZAPでS＋に戻りたい🍼【 #猫野ちゆる  /  #Vtuber 】",
+      "video_url": "https://www.youtube.com/watch?v=Nzt7ZNWVZxo",
+      "upload_date": "2026-12-01T20:00:13",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@nekono_chiyuru.json",
+      "title": "【 #ポケモンリーフグリーン  】完全初見‼️今度はナツメ戦🥄撃破なるか⁉️アドバイス🆗【 #猫野ちゆる  /  #Vtuber 】",
+      "video_url": "https://www.youtube.com/watch?v=kiV9oq7aOGs",
+      "upload_date": "2026-11-30T20:00:25",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@Toworu_.json",
+      "title": "【#雀魂】じゃんごうになりたい【新人Vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=brcFQibSqYo",
+      "upload_date": "2026-11-23T21:10:21",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@Toworu_.json",
+      "title": "【R.E.P.O.】麻雀部でアプデ後の世界へゆく【新人Vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=wJyCfxgCO1k",
+      "upload_date": "2026-11-13T21:00:56",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@Toworu_.json",
+      "title": "【誕生日】オギャー！告知もあるよ！【#男性vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=sYnBOdOAMgU",
+      "upload_date": "2026-11-01T21:01:17",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@Toworu_.json",
+      "title": "【誕生日前夜】マイクラ世界で誕生日を迎え日の出を拝む【#男性vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=kkwaFiOt05g",
+      "upload_date": "2026-10-31T23:56:07",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@kirihuda_ataru.json",
+      "title": "【ご報告】活動休止について少しだけお話します【#切札アタル】",
+      "video_url": "https://www.youtube.com/watch?v=g8O4Q8LJyw0",
+      "upload_date": "2026-08-11T23:01:33",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@kirihuda_ataru.json",
+      "title": "【スプラ3】超絶初心者です。指示待ってます【#新人Vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=lphAt2tbNuU",
+      "upload_date": "2026-06-19T00:00:13",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@kirihuda_ataru.json",
+      "title": "【大コラボ】めっちゃカメレオンというゲームをみんなでやってみようの会【#新人Vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=PqaoKJMhAWc",
+      "upload_date": "2026-06-18T21:00:31",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@kirihuda_ataru.json",
+      "title": "【雑談】せっかく誕生日なので少しお話しましょう【#新人Vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=1l-16_RlA14",
+      "upload_date": "2026-06-18T00:33:13",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@kirihuda_ataru.json",
+      "title": "【PICO PARK2】初ピコパークコラボ！というか初プレイ！どうやんのこれ～！！（切札アタル視点）",
+      "video_url": "https://www.youtube.com/watch?v=ypbWOAhrjyQ",
+      "upload_date": "2026-06-14T21:02:46",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@pieceofpudding3.json",
+      "title": "#毎月25日はプリンの日【プリンの日】ルシアと過ごすプリンの日 東京都　ミラノドルチェトレ・スパーデ【ルシア・アラモード】",
+      "video_url": "https://www.youtube.com/watch?v=Xo6TmOAhjpo",
+      "upload_date": "2026-09-25T22:00:29",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@pieceofpudding3.json",
+      "title": "#ニチアサ同時視聴【同時視聴】9月20日放送分　#初見歓迎 　名探偵プリキュア！　仮面ライダーマイス　角醒ハンターオメガホーン【ルシア・アラモード】",
+      "video_url": "https://www.youtube.com/watch?v=4kv848b8ljs",
+      "upload_date": "2026-09-23T21:00:14",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@pieceofpudding3.json",
+      "title": "#仮面ライダー555   【同時視聴】　47～50話　#初見歓迎【ルシア・アラモード】",
+      "video_url": "https://www.youtube.com/watch?v=kJGCHWjWkEA",
+      "upload_date": "2026-09-17T21:01:36",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@pieceofpudding3.json",
+      "title": "#ニチアサ同時視聴【同時視聴】9月13日放送分　#初見歓迎 　名探偵プリキュア！　仮面ライダーマイス　角醒ハンターオメガホーン【ルシア・アラモード】",
+      "video_url": "https://www.youtube.com/watch?v=M_isy9ThXUA",
+      "upload_date": "2026-09-16T21:04:55",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@pieceofpudding3.json",
+      "title": "#特捜戦隊デカレンジャー  【同時視聴】　Episode45～47　#初見歓迎【ルシア・アラモード】",
+      "video_url": "https://www.youtube.com/watch?v=Z-jDKRP7D4A",
+      "upload_date": "2026-09-11T21:00:43",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@memoa_923.json",
+      "title": "【#歌枠/#karaoke 】ゆったりおうた #shorts",
+      "video_url": "https://www.youtube.com/watch?v=-3_3px9bYE4",
+      "upload_date": "2026-05-16T22:02:19",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@memoa_923.json",
+      "title": "【#歌枠 / #KARAOKE 】GWだし夜更かしだってこわくないもんっ 【＃めもあ】",
+      "video_url": "https://www.youtube.com/watch?v=xCltoy0YjjQ",
+      "upload_date": "2026-05-03T22:58:46",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@memoa_923.json",
+      "title": "【#歌枠 / #KARAOKE 】ゆったりな夜をあなたと🌙 【＃めもあ】",
+      "video_url": "https://www.youtube.com/watch?v=1yt4fXf7cRs",
+      "upload_date": "2026-04-30T22:59:47",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@memoa_923.json",
+      "title": "【#ななはぴリクエスト歌枠リレー】にばんて！いきま～すっ【＃めもあ】",
+      "video_url": "https://www.youtube.com/watch?v=vp69BdBsnrc",
+      "upload_date": "2026-04-18T15:01:17",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@memoa_923.json",
+      "title": "【#歌枠 / #KARAOKE 】ゆったりお話とお歌とバレンタインと #shorts #めも遊び",
+      "video_url": "https://www.youtube.com/watch?v=WAXwpMylbEc",
+      "upload_date": "2026-02-14T23:00:07",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@amanosakatu.json",
+      "title": "【Minecraft】朝活マイクラ！今日はどこまで整地できるかな？⛏️ #まどろみ酒場   #縦型配信 【Vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=94q-T86PThw",
+      "upload_date": "2026-12-03T07:01:06",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@amanosakatu.json",
+      "title": "【飲酒朝活】朝活配信でのんびりお酒のみます🍺 #まどろみ酒場  【Vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=cYvp23jHFrI",
+      "upload_date": "2026-12-01T07:09:10",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@amanosakatu.json",
+      "title": "【筋トレ配信】スクワットの数を増やすのはみんな！チャンネル登録・高評価・初見さんの挨拶お願いします🙇‍♀️詳細は概要欄へ #まどろみ酒場  【Vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=8h7NcA03-oY",
+      "upload_date": "2026-11-29T22:02:47",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@mimic_teionvo.json",
+      "title": "#28【逆転検事1&2】声優Vの超アテレコ実況！👀🗝🎙🔥消えた遺体の謎…！？【みみっく=わんだぁぼっくす】【男性Vtuber】ネタバレ注意！",
+      "video_url": "https://www.youtube.com/watch?v=jKP6iezjUoo",
+      "upload_date": "2026-12-03T23:05:54",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@mimic_teionvo.json",
+      "title": "#4【BAIOHAZARD 2】バイオ古参ヲタクによるクラシック版ガチ実況プレイ！👀🗝🔫🧟消えたシェリーを探せ！【みみっく=わんだぁぼっくす】【男性Vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=MTClcoPGStQ",
+      "upload_date": "2026-12-02T23:07:37",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@mimic_teionvo.json",
+      "title": "【マナーチェック】いつものコーナー！配信をご視聴いただくときのお約束をみんなで一緒に確認しよう！👀🗝💬💡【みみっく=わんだぁぼっくす】【男性Vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=iopvM6-DscU",
+      "upload_date": "2026-11-30T23:02:37",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@kokoroninonno.json",
+      "title": "【朝活/作業雑談】おひるご飯代を決めつつ、ゆるさぎょうに取り組む【ココロニ・ノンノ/ななはぴ】",
+      "video_url": "https://www.youtube.com/watch?v=m1uJ-tA65a8",
+      "upload_date": "2026-12-04T08:19:22",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@JabiDevi.json",
+      "title": "#耐久配信 ♰ Ch登録14000人目前⁉️全力で歌います🎙 #歌枠",
+      "video_url": "https://www.youtube.com/watch?v=KlFPZ5pNuEo",
+      "upload_date": "2026-12-04T17:00:00",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@JabiDevi.json",
+      "title": "はーだる。#shorts #cover  #ILLGATOR #ラップ",
+      "video_url": "https://www.youtube.com/watch?v=u2FrXWu1Wm4",
+      "upload_date": "2026-12-03T18:00:37",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@JabiDevi.json",
+      "title": "#耐久配信 ♰ 同接50人を5分間キープできるまで終われない！🎙 #歌枠",
+      "video_url": "https://www.youtube.com/watch?v=Z5of2ZSg9kM",
+      "upload_date": "2026-12-02T17:01:33",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@JabiDevi.json",
+      "title": "#耐久配信 ♰ ２時間で高評価300いこうぜ！かっけぇ歌を歌いたい🎙 #歌枠",
+      "video_url": "https://www.youtube.com/watch?v=D-kox2DTZq8",
+      "upload_date": "2026-11-30T17:00:20",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
     }
   ]
 }
