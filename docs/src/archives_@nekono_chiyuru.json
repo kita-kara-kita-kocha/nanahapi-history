@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "title": "【3周年記念 #歌ってみた  】青と夏- Covered by 猫野ちゆる",
+      "image": "https://i.ytimg.com/vi_webp/WmNdfTxHnV8/maxresdefault.webp",
+      "alt": "【3周年記念 #歌ってみた  】青と夏- Covered by 猫野ちゆる",
+      "description": "猫野ちゆるからみんなに笑顔と愛をとどけます🌻\n\nご本家様：https://youtu.be/m34DPnRUfMU?si=NEO5ZqFvZ2LgXnum\n\nVocal：猫野ちゆる\nmix・movie...",
+      "videoId": "WmNdfTxHnV8",
+      "video_url": "https://www.youtube.com/watch?v=WmNdfTxHnV8",
+      "tags": [
+        "#歌ってみた"
+      ],
+      "upload_date": "2026-12-10T20:30:07"
+    },
+    {
       "title": "【3周年記念 #歌ってみた  】🍧🎐Covered by 猫野ちゆる",
       "image": "https://i.ytimg.com/vi_webp/FmNH-irAN_I/maxresdefault.webp",
       "alt": "【3周年記念 #歌ってみた  】🍧🎐Covered by 猫野ちゆる",
@@ -13,21 +25,9 @@
       "upload_date": "2026-12-10T20:30:00"
     },
     {
-      "title": "【3周年記念 #歌ってみた  】🍧🎐Covered by 猫野ちゆる",
-      "image": "https://i.ytimg.com/vi_webp/WmNdfTxHnV8/maxresdefault.webp",
-      "alt": "【3周年記念 #歌ってみた  】🍧🎐Covered by 猫野ちゆる",
-      "description": "猫野ちゆるからみんなに笑顔と愛をとどけます🌻\n\nご本家様：\n\nVocal：猫野ちゆる\nmix・movie：ななはぴ\ninst： \n\n🐈‥‥‥‥‥‥‥‥‥‥‥🐈\nネコの集会所 入会はこちら\nhttps:...",
-      "videoId": "WmNdfTxHnV8",
-      "video_url": "https://www.youtube.com/watch?v=WmNdfTxHnV8",
-      "tags": [
-        "#歌ってみた"
-      ],
-      "upload_date": "2026-12-10T20:30:00"
-    },
-    {
-      "title": "【 #記念配信 #雑談   】猫野ちゆるデビュー3周年をむかえました🎊【 #猫野ちゆる  /  #Vtuber 】",
-      "image": "https://i.ytimg.com/vi_webp/WHPEAEVEYeA/maxresdefault.webp",
-      "alt": "【 #記念配信 #雑談   】猫野ちゆるデビュー3周年をむかえました🎊【 #猫野ちゆる  /  #Vtuber 】",
+      "title": "【 #記念配信 #雑談   】猫野ちゆるデビュー3周年をむかえました🎊【 #猫野ちゆる  /  #Vtuber 】 2026-12-10 21:37",
+      "image": "https://i.ytimg.com/vi_webp/WHPEAEVEYeA/maxresdefault_live.webp",
+      "alt": "【 #記念配信 #雑談   】猫野ちゆるデビュー3周年をむかえました🎊【 #猫野ちゆる  /  #Vtuber 】 2026-12-10 21:37",
       "description": "何かをこんなに続けたことがなかったちゆだけど、\nななはぴのみんな、同期、そしてなにより\n✨観てくれるリスナーみんなのおかげです✨\nもっとその先までずっと一緒にいようね！\n\n\n🫧配信視聴のおやくそく🫧\n...",
       "videoId": "WHPEAEVEYeA",
       "video_url": "https://www.youtube.com/watch?v=WHPEAEVEYeA",
@@ -37,7 +37,7 @@
         "#記念配信",
         "#雑談"
       ],
-      "upload_date": "2026-12-10T20:00:00"
+      "upload_date": "2026-12-10T20:00:35"
     },
     {
       "title": "【 #プチプラネット  】HoYoverse最新作のスローライフ🍃【 #猫野ちゆる  /  #Vtuber 】",
@@ -11253,6 +11253,6 @@
     "#KARAOKE",
     "#オーバーウォッチ2"
   ],
-  "last_updated": "2026-12-10T18:37:08.312198",
+  "last_updated": "2026-12-10T21:38:01.923937",
   "total_videos": 709
 }

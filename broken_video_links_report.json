@@ -1,6 +1,6 @@
 {
   "total_checked": 70,
-  "broken_count": 3,
+  "broken_count": 5,
   "broken_links": [
     {
       "file": "archives_@rinka__angel.json",
@@ -15,6 +15,20 @@
       "video_url": "https://www.youtube.com/watch?v=hu1_j6tA2rQ",
       "upload_date": "2026-10-17T20:00:00",
       "error": "動画エラー（削除済みの可能性）: status=ERROR"
+    },
+    {
+      "file": "archives_@rinka__angel.json",
+      "title": "【限界】最強のおつまみは「味の素」と熱弁する泥酔女の末路 #shorts #リンエア",
+      "video_url": "https://www.youtube.com/watch?v=qobGxGSnslc",
+      "upload_date": "2026-10-14T20:00:19",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@rinka__angel.json",
+      "title": "【悲報】泥酔女、記憶がないまま毎月お金を搾取されていました… #shorts #リンエア",
+      "video_url": "https://www.youtube.com/watch?v=xW8uRrSrCSU",
+      "upload_date": "2026-10-13T20:00:05",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
     },
     {
       "file": "archives_@nekono_chiyuru.json",
