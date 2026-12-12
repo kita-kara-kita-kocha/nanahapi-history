@@ -46,13 +46,15 @@
       "upload_date": "2026-12-11T21:02:39"
     },
     {
-      "title": "【歌ってみた】憧憬の翼/*Luna【小羽ゆず/星降こゆ】",
+      "title": "【歌ってみた】憧憬の翼/*Luna【小羽ゆず/星降こゆ】 #桃源郷GTAS2",
       "image": "https://i.ytimg.com/vi_webp/NzDS6WhtVws/maxresdefault.webp",
-      "alt": "【歌ってみた】憧憬の翼/*Luna【小羽ゆず/星降こゆ】",
+      "alt": "【歌ってみた】憧憬の翼/*Luna【小羽ゆず/星降こゆ】 #桃源郷GTAS2",
       "description": "「この旅を後悔したことは　一度だってないよ」\n\n\n本家様:https://youtu.be/Uns56HtuejM?si=yFg9swjEwqWuiqmh\n\n桃源郷GTAS2で演じた小羽ゆずちゃん\n大...",
       "videoId": "NzDS6WhtVws",
       "video_url": "https://www.youtube.com/watch?v=NzDS6WhtVws",
-      "tags": [],
+      "tags": [
+        "#桃源郷GTAS2"
+      ],
       "upload_date": "2026-12-09T21:00:30"
     },
     {
@@ -15806,6 +15808,6 @@
     "#蕗の花女学院",
     "#なんなとのんの"
   ],
-  "last_updated": "2026-12-12T06:33:34.548873",
+  "last_updated": "2026-12-12T09:33:44.516851",
   "total_videos": 1133
 }
