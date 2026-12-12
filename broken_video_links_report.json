@@ -1,6 +1,6 @@
 {
   "total_checked": 70,
-  "broken_count": 5,
+  "broken_count": 6,
   "broken_links": [
     {
       "file": "archives_@rinka__angel.json",
@@ -35,6 +35,13 @@
       "title": "【3周年記念 #歌ってみた  】🍧🎐Covered by 猫野ちゆる",
       "video_url": "https://www.youtube.com/watch?v=FmNH-irAN_I",
       "upload_date": "2026-12-10T20:30:00",
+      "error": "動画エラー（削除済みの可能性）: status=ERROR"
+    },
+    {
+      "file": "archives_@Toworu_.json",
+      "title": "【マイクラハードコア】死んでもいいゲームなんてぬるすぎるぜ Part2【#男性vtuber】",
+      "video_url": "https://www.youtube.com/watch?v=aqrr1QOddjk",
+      "upload_date": "2026-11-28T21:01:03",
       "error": "動画エラー（削除済みの可能性）: status=ERROR"
     }
   ]
