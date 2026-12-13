@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "title": "【Japanese Ramen Simulator】クセの強いラーメン屋開店します【新人Vtuber】",
+      "image": "https://i.ytimg.com/vi_webp/TkijHxf9ifc/maxresdefault.webp",
+      "alt": "【Japanese Ramen Simulator】クセの強いラーメン屋開店します【新人Vtuber】",
+      "description": "▼参加者\n\n・星降こゆ\nX:https://x.com/koyuchan_\nYoutube:@koyuchan_ \n\n・mIlIn\nX:https://x.com/O03mm\nT:https://ww...",
+      "videoId": "TkijHxf9ifc",
+      "video_url": "https://www.youtube.com/watch?v=TkijHxf9ifc",
+      "tags": [],
+      "upload_date": "2026-12-14T21:00:00"
+    },
+    {
+      "title": "【#ホロじゃん 】ななはぴ麻雀部【新人Vtuber】",
+      "image": "https://i.ytimg.com/vi_webp/-nz7ltRRrRQ/maxresdefault.webp",
+      "alt": "【#ホロじゃん 】ななはぴ麻雀部【新人Vtuber】",
+      "description": "▼参加者\n\n・星降こゆ\nX:https://x.com/koyuchan_\nYoutube:@koyuchan_ \n\n・猫野ちゆる\nX:https://x.com/nekono_chiyuru\nYou...",
+      "videoId": "-nz7ltRRrRQ",
+      "video_url": "https://www.youtube.com/watch?v=-nz7ltRRrRQ",
+      "tags": [
+        "#ホロじゃん"
+      ],
+      "upload_date": "2026-12-13T21:00:00"
+    },
+    {
       "title": "【#雑談】作業雑談するよ【#男性vtuber】",
       "image": "https://i.ytimg.com/vi_webp/-nCzODaO_vw/maxresdefault.webp",
       "alt": "【#雑談】作業雑談するよ【#男性vtuber】",
@@ -6617,6 +6639,7 @@
     "#西乃うるり",
     "#モンハンワイルズ",
     "#ポケモン",
+    "#ホロじゃん",
     "#すぷらとぅーん3",
     "#休むな",
     "#ななクラハロウィン",
@@ -6650,6 +6673,6 @@
     "#valorant男女対抗戦",
     "#夏フェスv歌リレー"
   ],
-  "last_updated": "2026-12-13T15:35:48.958003",
-  "total_videos": 559
+  "last_updated": "2026-12-13T18:36:06.812910",
+  "total_videos": 561
 }
