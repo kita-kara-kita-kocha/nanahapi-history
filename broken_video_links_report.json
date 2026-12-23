@@ -1,6 +1,6 @@
 {
   "total_checked": 70,
-  "broken_count": 7,
+  "broken_count": 12,
   "broken_links": [
     {
       "file": "archives_@rinka__angel.json",
@@ -36,6 +36,41 @@
       "video_url": "https://www.youtube.com/watch?v=aqrr1QOddjk",
       "upload_date": "2026-11-28T21:01:03",
       "error": "動画エラー（削除済みの可能性）: status=ERROR"
+    },
+    {
+      "file": "archives_@memoa_923.json",
+      "title": "【#歌枠/#karaoke 】ゆったりおうた #shorts",
+      "video_url": "https://www.youtube.com/watch?v=-3_3px9bYE4",
+      "upload_date": "2026-05-16T22:02:19",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@memoa_923.json",
+      "title": "【#歌枠 / #KARAOKE 】GWだし夜更かしだってこわくないもんっ 【＃めもあ】",
+      "video_url": "https://www.youtube.com/watch?v=xCltoy0YjjQ",
+      "upload_date": "2026-05-03T22:58:46",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@memoa_923.json",
+      "title": "【#歌枠 / #KARAOKE 】ゆったりな夜をあなたと🌙 【＃めもあ】",
+      "video_url": "https://www.youtube.com/watch?v=1yt4fXf7cRs",
+      "upload_date": "2026-04-30T22:59:47",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@memoa_923.json",
+      "title": "【#ななはぴリクエスト歌枠リレー】にばんて！いきま～すっ【＃めもあ】",
+      "video_url": "https://www.youtube.com/watch?v=vp69BdBsnrc",
+      "upload_date": "2026-04-18T15:01:17",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
+    },
+    {
+      "file": "archives_@memoa_923.json",
+      "title": "【#歌枠 / #KARAOKE 】ゆったりお話とお歌とバレンタインと #shorts #めも遊び",
+      "video_url": "https://www.youtube.com/watch?v=WAXwpMylbEc",
+      "upload_date": "2026-02-14T23:00:07",
+      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
     },
     {
       "file": "archives_@amanosakatu.json",
