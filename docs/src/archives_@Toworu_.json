@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "title": "【#outlier 】溜まっていく欲求を隠れて発散しよう【新人Vtuber】",
+      "image": "https://i.ytimg.com/vi_webp/lQe8I_aJiLI/maxresdefault.webp",
+      "alt": "【#outlier 】溜まっていく欲求を隠れて発散しよう【新人Vtuber】",
+      "description": "▼参加者\n\n・星夢しゃろん\nX:https://x.com/hosim_syroon\nYoutube:https://www.youtube.com/@syaron_hoshimu\n\n・蛇火\nX:ht...",
+      "videoId": "lQe8I_aJiLI",
+      "video_url": "https://www.youtube.com/watch?v=lQe8I_aJiLI",
+      "tags": [
+        "#outlier"
+      ],
+      "upload_date": "2026-12-23T22:00:00"
+    },
+    {
       "title": "【Japanese Ramen Simulator】クセの強いラーメン屋開店します【新人Vtuber】",
       "image": "https://i.ytimg.com/vi_webp/TkijHxf9ifc/maxresdefault.webp",
       "alt": "【Japanese Ramen Simulator】クセの強いラーメン屋開店します【新人Vtuber】",
@@ -6639,6 +6651,7 @@
     "#西乃うるり",
     "#モンハンワイルズ",
     "#ポケモン",
+    "#outlier",
     "#ホロじゃん",
     "#すぷらとぅーん3",
     "#休むな",
@@ -6673,6 +6686,6 @@
     "#valorant男女対抗戦",
     "#夏フェスv歌リレー"
   ],
-  "last_updated": "2026-12-23T18:35:51.097316",
-  "total_videos": 561
+  "last_updated": "2026-12-23T21:36:28.860982",
+  "total_videos": 562
 }
