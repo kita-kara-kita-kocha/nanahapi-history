@@ -1,6 +1,6 @@
 {
   "total_checked": 70,
-  "broken_count": 10,
+  "broken_count": 9,
   "broken_links": [
     {
       "file": "archives_@rinka__angel.json",
@@ -56,13 +56,6 @@
       "title": "【#ななはぴリクエスト歌枠リレー】にばんて！いきま～すっ【＃めもあ】",
       "video_url": "https://www.youtube.com/watch?v=vp69BdBsnrc",
       "upload_date": "2026-04-18T15:01:17",
-      "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
-    },
-    {
-      "file": "archives_@memoa_923.json",
-      "title": "【#歌枠 / #KARAOKE 】ゆったりお話とお歌とバレンタインと #shorts #めも遊び",
-      "video_url": "https://www.youtube.com/watch?v=WAXwpMylbEc",
-      "upload_date": "2026-02-14T23:00:07",
       "error": "非公開動画: status=LOGIN_REQUIRED (3回リトライ後)"
     },
     {
